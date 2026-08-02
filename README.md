@@ -71,7 +71,3 @@ To use the project with local data, place the required files in the correspondin
 - NMF assigns each comment to its highest-weight topic, although some comments may discuss multiple themes.
 - Differences between subreddits are descriptive and were not tested for statistical significance.
 - The collected dataset represents the selected communities and observation period rather than all Frieren viewers.
-
-## Report
-
-The final Word report is available at `report/Frieren_Reddit_Analysis_Report.docx`.
