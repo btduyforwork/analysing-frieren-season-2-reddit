@@ -1,0 +1,61 @@
+{
+  "posts": 224,
+  "raw_root_comments": 6089,
+  "flattened_comments": 19018,
+  "processed_comments": 18385,
+  "topic_documents": 16939,
+  "filtered_comments": 633,
+  "usable_post_selftext": 78,
+  "post_date_min": "2026-01-01T21:13:23+00:00",
+  "post_date_max": "2026-05-25T19:57:12+00:00",
+  "comment_date_min": "2026-01-06T00:56:37+00:00",
+  "comment_date_max": "2026-07-19T10:03:02+00:00",
+  "post_subreddit": {
+    "Frieren": 167,
+    "anime": 57
+  },
+  "comment_subreddit": {
+    "anime": 11802,
+    "Frieren": 6583
+  },
+  "post_types": {
+    "Link post": 106,
+    "Text post": 63,
+    "Gallery": 40,
+    "Video": 12,
+    "Other": 3
+  },
+  "mean_post_score": 398.0669642857143,
+  "median_post_score": 8.5,
+  "mean_post_comments": 73.45089285714286,
+  "median_post_comments": 4.0,
+  "mean_sentiment": 0.2024849551264618,
+  "sentiment_counts": {
+    "Negative": 4469,
+    "Neutral": 4052,
+    "Positive": 9864
+  },
+  "sentiment_percent": {
+    "Negative": 24.30785966820778,
+    "Neutral": 22.03970628229535,
+    "Positive": 53.652434049496875
+  },
+  "topic_counts": {
+    "Demons, Magic, and Combat": 7674,
+    "Frieren, Himmel, and Past Memories": 2132,
+    "Season Structure and Future Story Arcs": 2116,
+    "Fern and Stark Relationship": 1909,
+    "Episode Reactions and Animation": 1619,
+    "Hero of the South and Demon King": 762,
+    "First-Class Mage Exam": 727
+  },
+  "topic_percent": {
+    "Demons, Magic, and Combat": 45.30373693842611,
+    "Frieren, Himmel, and Past Memories": 12.586339217191098,
+    "Season Structure and Future Story Arcs": 12.491882637699982,
+    "Fern and Stark Relationship": 11.26985064053368,
+    "Episode Reactions and Animation": 9.557825137257216,
+    "Hero of the South and Demon King": 4.498494598264361,
+    "First-Class Mage Exam": 4.291870830627546
+  }
+}
